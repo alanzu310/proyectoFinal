@@ -1,0 +1,167 @@
+body {
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    margin:0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    margin: 50px auto;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+h2 {
+    color:#333;
+    margin-top: 5px;
+}
+
+input, select {
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button {
+    width:100%;
+    padding:12px;
+    background:#2a5298;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover {
+    background:#1e3c72;
+}
+
+a {
+    display:block;
+    margin-top:10px;
+    color:#2a5298;
+}
+
+/* TABLAS */
+table {
+    width:100%;
+    border-collapse: collapse;
+    margin-top:20px;
+}
+
+th {
+    background:#2a5298;
+    color:white;
+    padding:10px;
+}
+
+td {
+    padding:10px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover {
+    background:#f1f1f1;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+a {
+    padding: 8px;
+    border-radius: 6px;
+}
+.btn-volver {
+    display: block;
+    margin-top: 15px;
+    padding: 10px;
+    background: #ccc;
+    color: #333;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-volver:hover {
+    background: #bbb;
+}
+
+select {
+    font-weight: bold;
+}
+
+body {
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    margin:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CONTENEDOR */
+.container {
+    background: white;
+    padding: 40px 30px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
+
+a {
+    display: block;
+    margin-top: 15px;
+    color: #2a5298;
+    text-decoration: none;
+}
+.logo {
+    width: 200px;
+    display: block;
+    margin: 0 auto 0px auto;
+}
